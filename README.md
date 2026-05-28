@@ -79,15 +79,13 @@ Using a 3-month rolling average with ±15% confidence range. The forecast accoun
 Ecommerce-Analytics/
 │
 ├── Ecommerce_Analysis.ipynb    # Full analysis notebook
-├── ecommerce_clean.csv         # Cleaned transaction data
-├── rfm_segments.csv            # Customer RFM scores & segments
 ├── monthly_revenue.png         # Revenue trend chart
 ├── customer_segments.png       # RFM segmentation pie chart
 ├── repeat_customers.png        # Repeat vs one-time customers
 ├── top_products.png            # Top 10 products by revenue
 ├── top_countries.png           # Top 10 countries by revenue
 └── revenue_forecast.png        # 3-month revenue forecast
-```
+> 📁 **Dataset:** Download `data.csv` from [Kaggle](https://www.kaggle.com/datasets/carrie1/ecommerce-data) and place it in the project root before running the notebook.
 
 ---
 
