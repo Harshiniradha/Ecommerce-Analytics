@@ -41,41 +41,39 @@ Customers segmented into 4 groups using Recency, Frequency, and Monetary (RFM) s
 - **At Risk** — used to buy frequently but haven't recently
 - **Lost** — low recency, frequency, and spend
 
-With a **65.6% repeat customer rate**, retention is a major revenue driver for this business.
+With a **65.6% repeat customer rate**, retention is a major revenue driver.
 
 ---
 
 ### Repeat vs One-time Customers
 ![Repeat Customers](repeat_customers.png)
 
-Nearly two-thirds of customers return for more than one purchase — a strong signal of product-market fit and customer satisfaction.
+Nearly two-thirds of customers return for more than one purchase — a strong signal of product-market fit.
 
 ---
 
 ### Top 10 Products by Revenue
 ![Top Products](top_products.png)
 
-PAPER CRAFT, LITTLE BIRDIE leads revenue generation. The top 10 products are predominantly gift and novelty items — consistent with a UK seasonal retail business.
+PAPER CRAFT, LITTLE BIRDIE leads revenue. Top 10 products are predominantly gift and novelty items.
 
 ---
 
 ### Top 10 Countries by Revenue
 ![Top Countries](top_countries.png)
 
-The United Kingdom dominates revenue by a significant margin. Netherlands, EIRE (Ireland), and Germany are the next strongest international markets — useful for targeted expansion strategy.
+United Kingdom dominates. Netherlands, EIRE, and Germany are the next strongest international markets.
 
 ---
 
 ### Revenue Forecast — Next 3 Months
 ![Revenue Forecast](revenue_forecast.png)
 
-Using a 3-month rolling average with ±15% confidence range. The forecast accounts for the upward seasonal trend observed in Q4 and projects continued growth into the next quarter.
+3-month rolling average forecast with ±15% confidence range. Projects continued Q4 seasonal growth.
 
 ---
 
 ## 🗂️ Project Structure
-
-```
 Ecommerce-Analytics/
 │
 ├── Ecommerce_Analysis.ipynb    # Full analysis notebook
@@ -85,7 +83,6 @@ Ecommerce-Analytics/
 ├── top_products.png            # Top 10 products by revenue
 ├── top_countries.png           # Top 10 countries by revenue
 └── revenue_forecast.png        # 3-month revenue forecast
-> 📁 **Dataset:** Download `data.csv` from [Kaggle](https://www.kaggle.com/datasets/carrie1/ecommerce-data) and place it in the project root before running the notebook.
 
 ---
 
@@ -112,25 +109,10 @@ jupyter notebook Ecommerce_Analysis.ipynb
 
 ## 🔍 Analysis Breakdown
 
-**Revenue Analysis**
-- Monthly revenue trends across all periods
-- Seasonal patterns and peak sales identification
-- Day-of-week revenue distribution
-
-**Customer Analytics**
-- RFM scoring (Recency, Frequency, Monetary)
-- 4-tier customer segmentation
-- Repeat vs one-time customer breakdown
-
-**Product & Regional Performance**
-- Top 10 products by revenue and quantity
-- Top 10 countries by total sales
-- Regional revenue concentration analysis
-
-**Forecasting**
-- 3-month revenue forecast using rolling average
-- Confidence interval projection
-- Trend and seasonality decomposition
+- **Revenue Analysis** — monthly trends, seasonal patterns, day-of-week distribution
+- **Customer Analytics** — RFM scoring, 4-tier segmentation, repeat vs one-time breakdown
+- **Product & Regional Performance** — top 10 products and countries by revenue
+- **Forecasting** — 3-month revenue forecast with confidence interval projection
 
 ---
 
@@ -139,11 +121,11 @@ jupyter notebook Ecommerce_Analysis.ipynb
 - **Retention focus pays off** — 65.6% repeat rate means loyalty programmes would have outsized impact
 - **Chase international markets** — Netherlands and Germany show strong potential beyond the UK
 - **Seasonal inventory planning** — Q4 spike requires advance stock preparation
-- **At Risk segment is recoverable** — targeted win-back campaigns for this RFM group could meaningfully lift revenue
+- **At Risk segment is recoverable** — targeted win-back campaigns could meaningfully lift revenue
 
 ---
 
 ## 📬 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshini-r-b9558a336)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshini-r-b9558a336)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Harshiniradha)
