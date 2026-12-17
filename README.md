@@ -3,7 +3,6 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 End-to-end sales analytics project on a real UK e-commerce dataset — covering revenue trends, customer segmentation, product performance, repeat purchase behaviour, and a 3-month revenue forecast.
@@ -69,7 +68,7 @@ United Kingdom dominates. Netherlands, EIRE, and Germany are the next strongest 
 ### Revenue Forecast — Next 3 Months
 ![Revenue Forecast](revenue_forecast.png)
 
-3-month rolling average forecast with ±15% confidence range. Projects continued Q4 seasonal growth.
+3-month rolling average projection with an assumed ±15% range. Projects continued Q4 seasonal growth.
 
 ---
 
